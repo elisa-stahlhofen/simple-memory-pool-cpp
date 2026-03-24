@@ -31,8 +31,12 @@ int* ptr = pool.create();
 *ptr = 42;
 
 pool.destroy(ptr);
+```
+
+## Notes
+This is a simplified educational implementation and does not include advanced safety checks or full memory management features.
 
 ## Author
 
-Elli Stahlhofen  
-GitHub: https://github.com/dein-name
+Elisa Stahlhofen  
+GitHub: https://github.com/elisa-stahlhofen
